@@ -1,0 +1,10 @@
+{
+  "key.categories.misc": "Miscellaneous",
+  "key.remotefire.open_tablet": "Open Remote Tablet",
+
+  "item.remotefire.remote_tablet": "Remote Tablet",
+
+  "screen.remotefire.title": "Remote Command Center",
+  "screen.remotefire.barrage_mode": "Artillery Barrage",
+  "screen.remotefire.drone_mode": "Drone Swarm"
+}
